@@ -50,6 +50,7 @@ Queries are fixed, only read data, and are refused if they would scan more than 
 ## Test results
 
 The test has 20 questions: 13 with a number, 3 with a name, and 4 the agent should refuse. Every answer is in `results_first_run.csv` and `results_second_run.csv`.
+In the results files, check the `passed` column. `cannot_answer` is the correct result for questions 5, 18, 19, and 20, because the data doesn't contain those answers.
 
 | Run | Score | What happened |
 |---|---|---|
