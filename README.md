@@ -3,6 +3,7 @@
 **A local AI agent that answers questions about Iowa liquor sales and checks its own numbers before showing them.**
 
 **Scored 19 of 20 on a 20-question test, with no wrong numbers shown.** Runs on Qwen3.5 9B on a laptop with 8 GB of video memory, with no API fees.
+![The agent answers one question with verified numbers and declines another](agent-demo.png)
 
 It uses the data from my [Iowa Spirits Outlook](https://github.com/RaulEDataAnalysis/iowa-spirits-outlook) project.
 
@@ -33,6 +34,7 @@ pip install -r requirements.txt
 python agent.py "Which bottle size is growing in grocery?"
 python run_test.py
 ```
+For a web page, run `python web.py` and open http://localhost:8000. It only works on your own computer.
 
 It uses `qwen3.5-agent` by default. Set `MODEL` to use another one. It reads the saved data in `data/`, so you don't need a Google Cloud account.
 
@@ -74,7 +76,7 @@ With the saved data, the model and files stay on the computer, so nothing goes t
 ## Where it can fail
 
 - Results vary. The same question can pass on one run and fail on the next.
-- The checker confirms that a number exists in the tool results. It can't tell if the number is attached to the wrong label, or if "up" should be "down." The test questions check for that.
+- The checker confirms that a number exists in the tool results. It can't tell if the number has the wrong label. In one answer, the agent said tequila was 10.4% of club sales "over this period," but that was the share for 2026 only.
 - It checks numbers, not words. A wrong claim with no number in it can get through.
 - Sales are what stores bought from the state, not what shoppers bought.
 
@@ -83,6 +85,7 @@ With the saved data, the model and files stay on the computer, so nothing goes t
 | File | What it does |
 |---|---|
 | `agent.py` | The loop that runs the model and tools |
+| `web.py` | A local web page for the agent |
 | `tools.py` | The five tools and fixed SQL |
 | `checker.py` | The number checker |
 | `run_test.py` | Scores the agent on `questions.csv` |
