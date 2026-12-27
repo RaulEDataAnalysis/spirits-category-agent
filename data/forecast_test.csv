@@ -1,0 +1,5 @@
+series,model_miss_pct,simple_guess_miss_pct
+Club | All spirits,5.8,3.8
+Club | Ready-to-drink,35.7,31.4
+Grocery | All spirits,2.7,2.3
+Grocery | Ready-to-drink,-1.4,-2.0

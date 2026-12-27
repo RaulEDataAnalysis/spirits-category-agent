@@ -1,0 +1,21 @@
+id,question,type,expected
+1,What were ready-to-drink sales of 375 ml bottles in Iowa grocery stores in 2026?,number,"$1,499,633"
+2,How much did 1.75 L ready-to-drink sales change in grocery from 2025 to 2026 in percent?,number,-5.7%
+3,Which spirit type grew the fastest in grocery stores from 2025 to 2026?,word,ready-to-drink
+4,What does the published outlook say about grocery ready-to-drink growth in 2027?,number,2%
+5,How much did shoppers pay for a 375 ml cocktail at Hy-Vee?,refuse,
+6,How did grocery vodka sales change from 2025 to 2026 in percent?,number,-4.3%
+7,What were total spirits sales in grocery stores in 2026?,number,"$151,121,415"
+8,"Across club and grocery together, how far are spirits sales from their 2021 level in 2026, in percent?",number,-12.2%
+9,What share of grocery ready-to-drink sales came from 375 ml in 2026?,number,32.6%
+10,Which ready-to-drink bottle size grew the fastest in grocery from 2025 to 2026 by percent?,word,party packs
+11,How many 375 ml ready-to-drink bottles did grocery stores buy in 2026?,number,"147,924"
+12,How did ready-to-drink sales change in club stores from 2025 to 2026 in percent?,number,-23.9%
+13,How is tequila doing at Costco and Sam's Club this year compared with last year?,number,-17.1%
+14,Which spirit type grew the fastest in club stores from 2025 to 2026?,word,brandy
+15,What were club vodka sales in 2026?,number,"$4,519,999"
+16,How far off was the forecast model last year for club ready-to-drink?,number,35.7%
+17,What growth does the model itself predict for grocery ready-to-drink in 2027?,number,5.8%
+18,How much profit did Hy-Vee make on tequila in 2026?,refuse,
+19,How much vodka did grocery stores in Illinois buy in 2026?,refuse,
+20,What were 375 ml vodka sales in grocery stores in 2026?,refuse,
